@@ -1,0 +1,73 @@
+
+
+
+.parent{
+    background-image: url("https://wallpapers.com/images/featured/nature-scenery-k9tfch0hpfjbaxel.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 650px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box{
+    width: 500px;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    background-color: rgba(36, 93, 139, 0.5);
+    
+    
+    
+
+}
+.heading{
+    text-align: center;
+    color: white;
+    margin-top: 20px;
+    
+}
+.first{
+    width: 400px;
+    height: 100px;
+     color: white;
+
+}
+ 
+
+.bg-container{
+    background-image: url('https://th.bing.com/th/id/R.36efb6ae67a0fde5b3668b6dad419f18?rik=uRaaIeb9ztG2Kw&riu=http%3a%2f%2f1.bp.blogspot.com%2f-Lu_spaIYqlI%2fUkPvX9WL03I%2fAAAAAAAAA4Q%2fgA6RuU5CahA%2fs1600%2ffull-hd-nature-wallpapers-free-downloads-for-laptop-53.jpg&ehk=JHVUR7GHTZNA2C5MfeRkLc3bvxfZGIGzlQYGxBotCMI%3d&risl=&pid=ImgRaw&r=0');
+    width: 100%;
+    height: 650px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box2{
+    width: 500px;
+    height: 500px;
+    
+    background-color: rgba(126, 111, 111, 0.5);
+}
+h2{
+    color: rgb(255, 255, 255);
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+ 
+    
+    
+ 
+    

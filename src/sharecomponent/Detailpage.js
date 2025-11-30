@@ -9,7 +9,7 @@ import axios from 'axios';
      const [user, updateuser] = useState({})
 
     const singleuser = async () => {
-        await axios.get(`http://localhost:5600/singleuser/${id}`).then((u) => {
+        await axios.get(`https://server-fvd7.onrender.com/singleuser/${id}`).then((u) => {
             console.log(u);
             updateuser(u.data.singleuser[0])
         })

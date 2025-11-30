@@ -31,7 +31,7 @@ function Useredit() {
 
   const myform = async (d) => {
     console.log(d,"test")
-    await axios.patch(`http://localhost:5600/updateuser/${id}`, d).then((r) => {
+    await axios.patch(`https://server-fvd7.onrender.com/updateuser/${id}`, d).then((r) => {
       console.log(r);
 
       if (r.data.status === 251) {

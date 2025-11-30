@@ -14,7 +14,7 @@ function Login() {
   
 
   const myform=async(fv)=>  {                       //fv ke ander data jayga ,fv ki jagah kuvh bhi le skte h
-      await axios.post(`http://localhost:5600/userlogin`,fv).then((d)=>{
+      await axios.post(`https://server-fvd7.onrender.com/userlogin`,fv).then((d)=>{
         console.log(d);
         if(d.data.status===251)
         {

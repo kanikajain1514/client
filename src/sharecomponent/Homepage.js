@@ -13,7 +13,7 @@ function Homepage() {
 
 
     const getusers = async () => {
-        await axios.get(`http://localhost:5600/alluser`).then((u) => {
+        await axios.get(`https://server-fvd7.onrender.com/alluser`).then((u) => {
             console.log(u);
             updateuser(u.data.datalist)
         })

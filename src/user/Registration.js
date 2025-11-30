@@ -11,7 +11,7 @@ function Registration() {
   const { register, handleSubmit,formState:{errors} } = useForm();
 
   const myform =async (d) => {
-    await axios.post(`http://localhost:5600/registoruser`,d).then((r)=>{
+    await axios.post(`https://server-fvd7.onrender.com/registoruser`,d).then((r)=>{
       console.log(r);
       if(r.data.status===330)
       {
